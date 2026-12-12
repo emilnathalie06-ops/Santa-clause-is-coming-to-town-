@@ -1,0 +1,150 @@
+@import url('https://googleapis.com');
+
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  background-color: #89BD9B;
+  color: #2c3e50;
+  display: flex;
+  justify-content: right;
+  align-items: right;
+  min-height: 100vh;
+  padding: 20px;
+  direction: rtl;
+}
+
+/* Main Card Container */
+.card {
+  background: #89BD9B;
+  max-width: 100%;
+  width: 100%;
+  border-radius: 20px;
+ /* Festive Red */
+}
+
+/* Header Section */
+.header {
+  background-color: #89BD9B; /* Festive Forest Green */
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 20px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.header p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Form Section */
+.form-container {
+  padding: 25px 25px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+  color: #34495e;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid #dcdde1;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  text-align: right;
+}
+  input:hover, select:hover, textarea:hover { 
+  background-color: #7C9F7D;
+  color: #000000;
+}
+
+
+
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #1e5631;
+  
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #a93226;
+}
+
+/* Footer Note */
+.footer-note {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #7f8c8d;
+  margin-top: 15px;
+}
+
+/* Falling Snowflakes */
+.snowflake {
+  color: #ffffff;
+  font-size: 1.5rem;
+  position: fixed;
+  top: -10%;
+  z-index: 10;
+  user-select: none;
+  pointer-events: none;
+  animation: fall 8s linear infinite;
+  opacity: 0.75;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(110vh) rotate(360deg); }
+}
+
+.snowflake:nth-child(1) { left: 10%; animation-duration: 7s; animation-delay: 0s; }
+.snowflake:nth-child(2) { left: 25%; animation-duration: 9s; animation-delay: 2s; }
+.snowflake:nth-child(3) { left: 45%; animation-duration: 6s; animation-delay: 1s; }
+.snowflake:nth-child(4) { left: 65%; animation-duration: 10s; animation-delay: 3s; }
+.snowflake:nth-child(5) { left: 80%; animation-duration: 8s; animation-delay: 0.5s; }
+.snowflake:nth-child(6) { left: 92%; animation-duration: 7.5s; animation-delay: 2.5s; }
+
+/* Keeps the card above the snow */
+.card {
+  position: relative;
+  z-index:1;
+}
